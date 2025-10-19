@@ -1,0 +1,18 @@
+import os
+from dotenv import load_dotenv
+load_dotenv()
+TELEGRAM_TOKEN=os.getenv('TELEGRAM_TOKEN','PUT_YOUR_TOKEN_HERE')
+DATABASE_URL=os.getenv('DATABASE_URL','sqlite+pysqlite:///bet_ai.db')
+ARTIFACTS_DIR=os.getenv('ARTIFACTS_DIR','artifacts')
+AUTO_INTERVAL_MIN=int(os.getenv('AUTO_INTERVAL_MIN','10'))
+WEB_PORT=int(os.getenv('WEB_PORT','8501'))
+TG_API_ID=os.getenv('TG_API_ID','')
+TG_API_HASH=os.getenv('TG_API_HASH','')
+W_AI=float(os.getenv('W_AI','0.45'))
+W_VIS=float(os.getenv('W_VIS','0.35'))
+W_CH=float(os.getenv('W_CH','0.20'))
+DWH_DIR=os.getenv('DWH_DIR','dwh')
+LOG_DIR=os.getenv('LOG_DIR','logs')
+os.makedirs(ARTIFACTS_DIR, exist_ok=True)
+os.makedirs(DWH_DIR, exist_ok=True)
+os.makedirs(LOG_DIR, exist_ok=True)
